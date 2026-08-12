@@ -7,7 +7,7 @@
 - **Java JDK 11+**
 - **Java Swing** – giao diện desktop
 - **JDBC** – kết nối cơ sở dữ liệu
-- **Microsoft SQL Server**
+- **PostgreSQL**
 - **SQL Server JDBC Driver 13.4.0**
 - **Visual Studio Code** (có thể sử dụng IntelliJ IDEA/Eclipse nếu cấu hình tương đương)
 
@@ -99,7 +99,7 @@ Service
 DAO
  │
  ▼
-SQL Server
+PostgreSQL
 ```
 
 ### UI
